@@ -114,8 +114,11 @@
       {
         "id": "24",
         "title": "२४",
-        "start_file": "batch_180_189/page_185.txt"
-      }
+        "start_file": "batch_180_189/page_184.txt"      },
+      {
+        "id": "25",
+        "title": "२५",
+        "start_file": "batch_190_199/page_199.txt"      }
     ],
     "section_breaks": [
       {
@@ -195,8 +198,9 @@
         "symbol": "□"
       },
       {
-        "file": "batch_180_189/page_184.txt",
-        "symbol": "□"      },
+        "file": "batch_180_189/page_183.txt",
+        "symbol": "□"
+      },
       {
         "file": "batch_190_199/page_198.txt",
         "symbol": "□"      }

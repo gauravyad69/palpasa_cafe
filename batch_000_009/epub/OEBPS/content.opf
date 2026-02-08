@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package version="2.0" unique-identifier="uuid_id" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>पल्पसा क्याफे</dc:title>
+    <dc:creator opf:role="aut">नारायण वाग्ले</dc:creator>
+    <dc:language>ne</dc:language>
+    <dc:date>2005</dc:date>
+    <dc:description>Palpasa Cafe - A Nepali Novel</dc:description>
+    <dc:publisher>पब्लिकेसन नेपा ~ लय</dc:publisher>
+    <dc:issued>2005</dc:issued>
+    <dc:identifier id="uuid_id">urn:uuid:palpasa-kapaafe-001</dc:identifier>
+  </metadata>
+  <manifest>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="cover" href="cover.html" media-type="application/xhtml+xml"/>
+    <item id="preface" href="preface.html" media-type="application/xhtml+xml"/>
+    <item id="ch1" href="ch1.html" media-type="application/xhtml+xml"/>
+    <item id="ch2" href="ch2.html" media-type="application/xhtml+xml"/>
+    <item id="ch3" href="ch3.html" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover"/>
+    <itemref idref="preface"/>
+    <itemref idref="ch1"/>
+    <itemref idref="ch2"/>
+    <itemref idref="ch3"/>
+  </spine>
+</package>

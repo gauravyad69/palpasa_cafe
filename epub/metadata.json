@@ -99,6 +99,11 @@
         "id": "19",
         "title": "१९",
         "start_file": "batch_140_149/page_146.txt"
+      },
+      {
+        "id": "20",
+        "title": "२०",
+        "start_file": "batch_150_159/page_154.txt"
       }
     ],
     "section_breaks": [
@@ -163,7 +168,12 @@
         "symbol": "□"      },
       {
         "file": "batch_140_149/page_145.txt",
-        "symbol": "□"      }
+        "symbol": "□"
+      },
+      {
+        "file": "batch_150_159/page_153.txt",
+        "symbol": "□"
+      }
     ]
   }
 }

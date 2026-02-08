@@ -20,6 +20,16 @@
         "id": "3",
         "title": "३",
         "start_file": "batch_020_029/page_026.txt"
+      },
+      {
+        "id": "4",
+        "title": "४",
+        "start_file": "batch_030_039/page_032.txt"
+      },
+      {
+        "id": "5",
+        "title": "५",
+        "start_file": "batch_030_039/page_038.txt"
       }
     ],
     "section_breaks": [
@@ -33,6 +43,14 @@
       },
       {
         "file": "batch_020_029/page_025.txt",
+        "symbol": "□"
+      },
+      {
+        "file": "batch_030_039/page_031.txt",
+        "symbol": "□"
+      },
+      {
+        "file": "batch_030_039/page_037.txt",
         "symbol": "□"
       }
     ]

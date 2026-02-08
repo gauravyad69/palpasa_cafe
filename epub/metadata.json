@@ -1,0 +1,40 @@
+{
+  "book_info": {
+    "title": "पल्पसा क्याफे",
+    "author": "नारायण वाग्ले",
+    "language": "Nepali"
+  },
+  "structure": {
+    "chapters": [
+      {
+        "id": "1",
+        "title": "१",
+        "start_file": "batch_010_019/page_011.txt"
+      },
+      {
+        "id": "2",
+        "title": "२",
+        "start_file": "batch_010_019/page_017.txt"
+      },
+      {
+        "id": "3",
+        "title": "३",
+        "start_file": "batch_020_029/page_026.txt"
+      }
+    ],
+    "section_breaks": [
+      {
+        "file": "batch_010_019/page_010.txt",
+        "symbol": "□"
+      },
+      {
+        "file": "batch_010_019/page_016.txt",
+        "symbol": "□"
+      },
+      {
+        "file": "batch_020_029/page_025.txt",
+        "symbol": "□"
+      }
+    ]
+  }
+}

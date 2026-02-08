@@ -129,6 +129,16 @@
         "id": "27",
         "title": "२७",
         "start_file": "batch_210_219/page_216.txt"
+      },
+      {
+        "id": "28",
+        "title": "२८",
+        "start_file": "batch_220_229/page_227.txt"
+      },
+      {
+        "id": "28",
+        "title": "अन्त्यमा",
+        "start_file": "batch_230_239/page_237.txt"
       }
     ],
     "section_breaks": [
@@ -222,6 +232,14 @@
       },
       {
         "file": "batch_210_219/page_215.txt",
+        "symbol": "□"
+      },
+      {
+        "file": "batch_230_239/page_236.txt",
+        "symbol": "□"
+      },
+      {
+        "file": "batch_240_249/page_243.txt",
         "symbol": "□"
       }
     ]

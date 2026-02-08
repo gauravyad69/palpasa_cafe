@@ -84,14 +84,14 @@
       },
       {
         "file": "batch_050_059/page_051.txt",
-       ,
-      {
-        "file": "batch_070_079/page_073.txt",
         "symbol": "□"
-      } "symbol": "□"
       },
       {
         "file": "batch_050_059/page_058.txt",
+        "symbol": "□"
+      },
+      {
+        "file": "batch_070_079/page_073.txt",
         "symbol": "□"
       }
     ]

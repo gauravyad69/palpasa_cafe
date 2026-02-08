@@ -30,6 +30,21 @@
         "id": "5",
         "title": "५",
         "start_file": "batch_030_039/page_038.txt"
+      },
+      {
+        "id": "6",
+        "title": "६",
+        "start_file": "batch_040_049/page_046.txt"
+      },
+      {
+        "id": "7",
+        "title": "७",
+        "start_file": "batch_050_059/page_052.txt"
+      },
+      {
+        "id": "8",
+        "title": "८",
+        "start_file": "batch_050_059/page_059.txt"
       }
     ],
     "section_breaks": [
@@ -45,12 +60,24 @@
         "file": "batch_020_029/page_025.txt",
         "symbol": "□"
       },
-      {
-        "file": "batch_030_039/page_031.txt",
+      { "file": "batch_030_039/page_031.txt",
         "symbol": "□"
       },
       {
         "file": "batch_030_039/page_037.txt",
+        "symbol": "□"
+
+      },
+      {
+        "file": "batch_040_049/page_045.txt",
+        "symbol": "□"
+      },
+      {
+        "file": "batch_050_059/page_051.txt",
+        "symbol": "□"
+      },
+      {
+        "file": "batch_050_059/page_058.txt",
         "symbol": "□"
       }
     ]

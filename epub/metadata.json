@@ -50,6 +50,11 @@
         "id": "9",
         "title": "९",
         "start_file": "batch_060_069/page_066.txt"
+      },
+      {
+        "id": "10",
+        "title": "१०",
+        "start_file": "batch_070_079/page_074.txt"
       }
     ],
     "section_breaks": [
@@ -79,7 +84,11 @@
       },
       {
         "file": "batch_050_059/page_051.txt",
+       ,
+      {
+        "file": "batch_070_079/page_073.txt",
         "symbol": "□"
+      } "symbol": "□"
       },
       {
         "file": "batch_050_059/page_058.txt",
